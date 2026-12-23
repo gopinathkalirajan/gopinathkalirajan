@@ -4,6 +4,8 @@
 
 I'm a third-year B.Tech Artificial Intelligence and Data Science student interested in using data and technology to solve real-world problems. I'm currently building my skills in data analytics while exploring the wider field of AI.
 
+🌐 **[View My Portfolio](https://gopinathkalirajan.github.io/gopinathkalirajan/Gopinath_Portfolio.html)**
+
 - 🌱 Currently learning: Data Analytics, Python, SQL and Power BI
 - 📊 Interested in: Data Analysis, AI and practical technology solutions
 - 💻 I enjoy building projects and learning by doing

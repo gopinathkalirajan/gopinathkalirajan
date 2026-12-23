@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm GK 👋
 
-<!--
-**gopinathkalirajan/gopinathkalirajan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Data Science Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm a third-year B.Tech Artificial Intelligence and Data Science student interested in using data and technology to solve real-world problems. I'm currently building my skills in data analytics while exploring the wider field of AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning: Data Analytics, Python, SQL and Power BI
+- 📊 Interested in: Data Analysis, AI and practical technology solutions
+- 💻 I enjoy building projects and learning by doing
+
+### 🛠️ Skills & Tools
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Excel, Pandas, Matplotlib
+- **Visualization:** Power BI
+- **Web Basics:** HTML, CSS, JavaScript
+
+### 📌 Projects
+
+- [Employee Workforce & Salary Analysis](https://github.com/gopinathkalirajan/Employee-Workforce-Analysis) — Exploring workforce and salary data.
+- [Bike Sales Analysis](https://github.com/gopinathkalirajan/Bike-Sales-Analysis) — Analyzing bike sales data.
+- [Monthly Expenses Tracker](https://github.com/gopinathkalirajan/Monthly-Expenses-Tracker) — Tracking and reviewing monthly expenses.
+
+### 🤝 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/gopinathrk/)
+- [GitHub](https://github.com/gopinathkalirajan)
+
+---
+*Always learning. Always building.*
